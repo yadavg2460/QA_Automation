@@ -1,0 +1,41 @@
+[
+  {
+    "firstName": "Ram",
+    "lastName": "Sharma",
+    "birthdate": "1995-06-15",
+    "email": "ram.sharma@example.com",
+    "phone": "9841234567",
+    "street1": "Putalisadak",
+    "street2": "",
+    "city": "Kathmandu",
+    "stateProvince": "Bagmati",
+    "postalCode": "44600",
+    "country": "Nepal"
+  },
+  {
+    "firstName": "Sita",
+    "lastName": "Khadka",
+    "birthdate": "1998-02-20",
+    "email": "sita.khadka@example.com",
+    "phone": "9812345678",
+    "street1": "Lalitpur",
+    "street2": "Jawalakhel",
+    "city": "Lalitpur",
+    "stateProvince": "Bagmati",
+    "postalCode": "44700",
+    "country": "Nepal"
+  },
+  {
+    "firstName": "Hari",
+    "lastName": "Thapa",
+    "birthdate": "1992-11-05",
+    "email": "hari.thapa@example.com",
+    "phone": "9800000000",
+    "street1": "Pokhara",
+    "street2": "Lakeside",
+    "city": "Pokhara",
+    "stateProvince": "Gandaki",
+    "postalCode": "33700",
+    "country": "Nepal"
+  }
+]
